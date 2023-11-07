@@ -46,7 +46,7 @@ Vypisované hodnoty pro periodika
 
 Vypisované hodnoty je možné modifikovat pomocí argumentů '-p' pro periodika a '-m' pro monografie. Hodnoty se oddělují mezerou. Pořadí, v jakém se hodnoty zadávají, je zohledněno při uspořádání sloupců v generované tabulce.
 
-## Možné hodnoty pro periodika:
+## Možné hodnoty pro periodika
 
 | hodnota | popis |
 | ------- | ----- |
@@ -65,7 +65,7 @@ Vypisované hodnoty je možné modifikovat pomocí argumentů '-p' pro periodika
 | `base_uuid` | uuid základní úrovně (tj. čísla nebo přílohy) |
 | `base_lvl` | základní úroveň (tj. `MODS_SUPPL` nebo `MODS_ISSUE`) |
 
-## Možné hodnoty pro monografie:
+## Možné hodnoty pro monografie
 
 | hodnota | popis |
 | ------- | ----- |
@@ -100,7 +100,7 @@ Hodnoty, v nichž jsou rozsahy datumů (uvedené pomlčkou mezi), jsou rozdělen
 
 Záměrem této funkčnosti skriptu je možnost řadit periodika od nejstaršího čísla k nejnovějšímu. Díky tomu je možné kontrolovat správnost bibliografických údajů na základě číselné posloupnosti jednotlivých čísel. Tímto způsobem je možné odhalit překlepy v `dateIssued`, `partNumber`, ale i pomíchání více titulů s vlastními číselnými řadami pod jeden titul.
 
-## Příklad využití pro kontrolu, zda číselná řada postupuje po jedné:
+## Příklad využití pro kontrolu, zda číselná řada postupuje po jedné
 
 1. Předpokládejme, že ve sloupci E máme hodnoty "dateIssued start" a ve sloupci G máme partNumber čísla
 2. Seřadíme si tabulku. 1. prioritu řazení definujeme dle titulu, 2. prioritu řazení dle "dateIssued start"
@@ -110,7 +110,7 @@ Záměrem této funkčnosti skriptu je možnost řadit periodika od nejstaršíh
 	
 Ad 3. bod: Pokud chceme eliminovat nuly u chybějících čísel, můžeme vytvořit funkci `=KDYŽ(AND(G3>G2;G3<G4);1;0)`, která kontroluje, zda je předchozí číslo nižší a následující číslo vyšší.
 
-## Limity:
+## Limity
 
 - při kontrole je nutné odfiltrovat nežádoucí nálezy, tj. přelomy ročníků, chybějící čísla a datumy uvedené v partNumber
 - kontrolu nelze provést, pokud je na jeden rok (RRRR) nebo na jeden měsíc (MM.RRRR) uvedeno více čísel
