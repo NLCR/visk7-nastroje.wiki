@@ -4,7 +4,7 @@ Skript je určený k vypsání bibliografických metadat z hlavního metadatové
 
 Skript vytřídí monografie a periodika a v excelovém souboru založí pro každý typ dokumentu vlastní list. Ve výchozím nastavení se tedy zakládají dva listy: 'Monografie' a 'Periodika'. 
 
-Aktuální verze skriptu (0.1) byla vyvíjena a testována na základě dosud nejpoužívanějších verzích Definic metadatových formátů, tj. DMF pro periodika v. 1.8 a DMF pro monografie v. 1.4.
+Aktuální verze skriptu (0.1) byla vyvíjena a testována na základě dosud nejpoužívanějších verzí Definic metadatových formátů, tj. DMF pro periodika v. 1.8 a DMF pro monografie v. 1.4.
 
 # Příklad spuštění v příkazové řádce Windows
 
