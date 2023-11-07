@@ -6,7 +6,7 @@ Skript vytřídí monografie a periodika a v excelovém souboru založí pro ka�
 
 Aktuální verze skriptu (0.1) byla vyvíjena a testována na základě dosud nejpoužívanějších verzí Definic metadatových formátů, tj. DMF pro periodika v. 1.8 a DMF pro monografie v. 1.4.
 
-# Příklad spuštění v příkazové řádce Windows
+# Příklad spuštění v příkazovém řádku Windows
 
 `c:\temp>mets2xlsx_windows_v-0-1.exe -p title title_uuid urnnbn -m volume_title volume_uuid ccnb urnnbn -s c:\temp\data -o c:\temp\test.xlsx -d`
 
