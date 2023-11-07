@@ -1,1 +1,1 @@
-Welcome to the visk7-nastroje wiki!
+V tomto repozitáři se nacházejí nástroje, jejichž cílem je usnadnit řešitelům projektů z programu VISK 7 kontrolu digitalizovaných dokumentů. 
