@@ -78,8 +78,8 @@ Vypisované hodnoty je možné modifikovat pomocí argumentů '-p' pro periodika
 | `ccnb` | číslo České národní bibliografie |
 | `isbn` | identifikátor isbn |
 | `urnnbn` | identifikátor urn:nbn |
-| `record_source` | sigla zdrojového katalogizačního záznamu (uváděno na titulové úrovni v `//recordInfo/recordContentSource`) |
-| `record_id` | identifikátor zdrojového katalogizačního záznamu (uváděno na titulové úrovni v `//recordInfo/recordIdentifier`) |
+| `record_source` | sigla zdrojového katalogizačního záznamu (uváděno na úrovni svazku v `//recordInfo/recordContentSource`) |
+| `record_id` | identifikátor zdrojového katalogizačního záznamu (uváděno na úrovni svazku v `//recordInfo/recordIdentifier`) |
 | `base_lvl` | základní úroveň (dle Definic metadatových formátů očekáváno `MODS_VOLUME`, skript pracuje i s `MODS_SUPPL`) |
 
 # Interpretace datumů
